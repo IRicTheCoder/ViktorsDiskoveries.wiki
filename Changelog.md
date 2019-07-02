@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="http://oi67.tinypic.com/286tv87.jpg">
+</p>
 # Version 0.1 (Pre-Alpha)
 - Slimes will drop slime resources if they eat kookadoba
 - Crystal and Pink Slimes will drop Strange Diamonds and Manifold Cubes respectively if they eat spicy tofu
