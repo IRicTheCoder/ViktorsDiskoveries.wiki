@@ -1,1 +1,3 @@
-![Viktor's Diskoveries](http://oi66.tinypic.com/2pzh4k8.jpg)
+<p align="center">
+  <img src="http://oi66.tinypic.com/2pzh4k8.jpg">
+</p>
