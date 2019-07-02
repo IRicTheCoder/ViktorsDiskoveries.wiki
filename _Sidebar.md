@@ -1,7 +1,7 @@
 **[Mod Pages](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki)**
-* [Features](./List-of-Features)
-* [Roadmap](./Roadmap)
-* [Changelog](./Changelog)
+* [Features](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/List-of-Features)
+* [Roadmap](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Roadmap)
+* [Changelog](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Changelog)
 
 **[Slime Fidings](#)**
 * [What is It?](#)
