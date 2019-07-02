@@ -25,7 +25,7 @@
 | ------------- | ------------- |
 | Ranchable Tarrs | Tarrs will produce plorts that will have special properties |
 | Extra Gadget Zones | New gadget zones added to the ranch expansions |
-| The Slimetlantis | A new area accessible via Viktor's Workshop that has slimes that live underwater |
+| The Slimetlantis | A new area accessible via Viktor's Workshop that has slimes that live underwater. This brings some new features, upgrades and gadgets |
 | Splitable Largos | Feed a Tarr Plort to a largo, it will split into it's source slimes |
 | "Meteor Slime" | A reinvention of the meteor slime |
 | Cubinator | Turns a slime into a cube version, courtesy of Viktor Humphries (This will actually be useful) _Separated from the New Gadgets as this is more than a normal gadget_ |
