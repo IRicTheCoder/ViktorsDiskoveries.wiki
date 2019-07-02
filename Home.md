@@ -1,1 +1,1 @@
-Viktor's Diskoveries (or Discoveries) is an expansion for Slime Rancher. You can find a full list of features in this .
+![Viktor's Diskoveries](http://oi66.tinypic.com/2pzh4k8.jpg)
