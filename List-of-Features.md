@@ -32,3 +32,4 @@
 | New Gadgets | New gadgets that bring new mechanics into the game, including reviving some old game ideas like the Hydro Shower |
 | Oversized Slimes | Create new largos, gordos, hugos (from Huge, a 3 plort hybrid) and even roaming gordos |
 | Stylized Gordos | Gordos will now receive the Secret Style too (if the DLC is installed) |
+| NPC Based Pods | Viktor created special pods for all NPC's in the game, those pods require an upgrade (per pod type) to be opened and will contain special things to help progress in the lore/story of the mod |
