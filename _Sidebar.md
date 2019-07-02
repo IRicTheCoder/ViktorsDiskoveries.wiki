@@ -1,2 +1,3 @@
-**The Slime Vaccine**
+**Slime Fidings**
 * [What is It?](#)
+* [The Slime Vaccine](#)
