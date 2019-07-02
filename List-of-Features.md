@@ -1,5 +1,24 @@
 # Implemented Features
+**PLEASE NOTE: This mod is lore/story based, which means that some of these features need to be unlocked in order for them to be present**
+
+| Feature Name  | Description | Added in | Last Update |
+| ------------- | ------------- | ------------- | ------------- |
+| Adv. Collectors | Plort collectors can now collect Slime Resources | 0.1 | 0.1 |
+| Strange Diets | Slimes will drop slime resources if they eat kookadobas or spicy tofu | 0.1| 0.1 |
+| Super Favorites | All slimes have super favorites, those are foods that ensure they drop 3 plorts (Gilded Ginger for now) | 0.1 | 0.1 |
+| Extra Vacs | Saber slimes can now be vacuumed, other things to be added | 0.1 | 0.1 |
+| Extra Favs | Saber slimes and Pink slimes now have favorite foods | 0.1 | 0.1 |
 
 # Features Under Development
+| Feature Name  | Description | State |
+| ------------- | ------------- | ------------- |
+| Config System | Allows the mod to be configured and features disabled | 40% Done | 
+| Global Save System | Somethings that you unlock during gameplay, can stay even if you create a new save | 10% Done |
+| New Farmables | Make kookadobas and Gilded Ginger farmable with a special upgrade | 5% Done |
 
 # Planned Features
+| Feature Name  | Description |
+| ------------- | ------------- |
+| Ranchable Tarrs | Tarrs will produce plorts that will have special properties |
+| Extra Gadget Zones | New gadget zones added to the ranch expansions |
+| The Slimetlantis | A new area accessible via Viktor's Workshop that has slimes that live underwater |
