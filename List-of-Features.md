@@ -26,3 +26,5 @@
 | "Meteor Slime" | A reinvention of the meteor slime |
 | Cubinator | Turns a slime into a cube version, courtesy of Viktor Humphries (This will actually be useful) _Separated from the New Gadgets as this is more than a normal gadget_ |
 | New Gadgets | New gadgets that bring new mechanics into the game, including reviving some old game ideas like the Hydro Shower |
+| Oversized Slimes | Create new largos, hugos (from Huge, a 3 plort hybrid) and even roaming gordos |
+| Stylized Gordos | Gordos will now receive the Secret Style too (if the DLC is installed) |
