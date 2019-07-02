@@ -1,5 +1,5 @@
 **Mod Pages**
-* [Features](/List-of-Features)
+* [Features](./List-of-Features)
 * [Roadmap](#)
 * [Changelog](#)
 
