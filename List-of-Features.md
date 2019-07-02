@@ -22,3 +22,4 @@
 | Ranchable Tarrs | Tarrs will produce plorts that will have special properties |
 | Extra Gadget Zones | New gadget zones added to the ranch expansions |
 | The Slimetlantis | A new area accessible via Viktor's Workshop that has slimes that live underwater |
+| Splitable Largos | Feed a Tarr Plort to a largo, it will split into it's source slimes |
