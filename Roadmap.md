@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  <img width="40%" src="http://oi63.tinypic.com/2ivybzl.jpg">
+  <img width="50%" src="http://oi63.tinypic.com/2ivybzl.jpg">
 </p>
