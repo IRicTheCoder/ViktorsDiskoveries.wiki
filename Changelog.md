@@ -4,4 +4,5 @@
 - Plort Collectors can now collect Slime Resources too
 - Saber Slimes and Pink Slimes have favorite foods (info available on the Slime Pedia)
 - Saber Slimes can now be vacuumed
+- Gilded Ginger can be fed to all slimes and will make them drop 3 plorts
 - Intro mail into the mod added (Starting point of the mod's story/lore)
