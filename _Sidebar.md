@@ -1,3 +1,3 @@
-**Slime Fidings (v1.0)**
+**Slime Fidings**
 * [What is It?](#)
 * [The Slime Vaccine](#)
