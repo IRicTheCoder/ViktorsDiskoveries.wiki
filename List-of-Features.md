@@ -24,4 +24,5 @@
 | The Slimetlantis | A new area accessible via Viktor's Workshop that has slimes that live underwater |
 | Splitable Largos | Feed a Tarr Plort to a largo, it will split into it's source slimes |
 | "Meteor Slime" | A reinvention of the meteor slime |
-| Cubinator | Turns a slime into a cube version, courtesy of Viktor Humphries |
+| Cubinator | Turns a slime into a cube version, courtesy of Viktor Humphries (This will actually be useful) _Separated from the New Gadgets as this is more than a normal gadget_ |
+| New Gadgets | New gadgets that bring new mechanics into the game, including reviving some old game ideas like the Hydro Shower |
