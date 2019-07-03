@@ -1,11 +1,5 @@
 <p align="center">
-<a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki"><img src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"></a><br>
-<img width="30%" src="https://drive.google.com/uc?export=view&id=1XJ4Cs7M52WI_nMaUJeculcryus69zxvZ">
-<a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Roadmap"><img width="30%" src="https://drive.google.com/uc?export=view&id=15pEzSQAXNYmBCIm-RB3-KLGJ3VFegCA0"></a>
-<a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Changelog"><img width="30%" src="https://drive.google.com/uc?export=view&id=1ZnqZ8jSNFaEIEKh1GlWaibHUyjW6FKcV"></a><br>
-<img width="30%" src="https://drive.google.com/uc?export=view&id=1j1nYSr0fvh3NTYJQ89q0HsCJL6Ww9kI0">
-<img width="30%" src="https://drive.google.com/uc?export=view&id=1R7wabwDGE6-vCaONB7pFuzsPGybjBfxb">
-<img width="30%" src="https://drive.google.com/uc?export=view&id=1R7wabwDGE6-vCaONB7pFuzsPGybjBfxb">
+<a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki"><img src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"></a>
 </p>
 <hr>
 <p align="center"><img width="60%" src="https://drive.google.com/uc?export=view&id=1XJ4Cs7M52WI_nMaUJeculcryus69zxvZ"></p>
