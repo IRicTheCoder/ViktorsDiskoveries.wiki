@@ -5,4 +5,4 @@
 
 **[Slime Fidings](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/SlimeFindings)**
 * [What is It?](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/SlimeFindings)
-* [The Slime Vaccine](#)
+* [Slime Vaccine](#)
