@@ -1,6 +1,6 @@
 <p align="center">
 <img src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"><br><br>
-<a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/List-of-Features"><img width="30%" src="https://drive.google.com/uc?export=view&id=1XJ4Cs7M52WI_nMaUJeculcryus69zxvZ"></a>
+<a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Features"><img width="30%" src="https://drive.google.com/uc?export=view&id=1XJ4Cs7M52WI_nMaUJeculcryus69zxvZ"></a>
 <a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Roadmap"><img width="30%" src="https://drive.google.com/uc?export=view&id=15pEzSQAXNYmBCIm-RB3-KLGJ3VFegCA0"></a>
 <a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Changelog"><img width="30%" src="https://drive.google.com/uc?export=view&id=1ZnqZ8jSNFaEIEKh1GlWaibHUyjW6FKcV"></a>
 </p>
