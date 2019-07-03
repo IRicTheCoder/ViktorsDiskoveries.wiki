@@ -1,4 +1,9 @@
-<p align="center"><img src="https://drive.google.com/uc?export=view&id=1XJ4Cs7M52WI_nMaUJeculcryus69zxvZ"></p>
+<p align="center">
+<img src="https://drive.google.com/uc?export=view&id=1XJ4Cs7M52WI_nMaUJeculcryus69zxvZ"><br>
+<a href="#"><img width="20%" src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"></a>
+<a href="#"><img width="25%" src="https://drive.google.com/uc?export=view&id=15pEzSQAXNYmBCIm-RB3-KLGJ3VFegCA0"></a>
+<a href="#"><img width="25%" src="https://drive.google.com/uc?export=view&id=1ZnqZ8jSNFaEIEKh1GlWaibHUyjW6FKcV"></a>
+</p>
 
 # Implemented Features
 **PLEASE NOTE: This mod is lore/story based, which means that some of these features need to be unlocked in order for them to be present. Any feature on this list can still be removed, at any state of the development.**
