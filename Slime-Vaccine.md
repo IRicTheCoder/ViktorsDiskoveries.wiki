@@ -7,7 +7,7 @@
 <p align="center"><i>There is a summary at the end for those of you that don't want to read the lore</i></p>
 
 # What is the Slime Vaccine?
-The slime vaccine is an invention that Viktor made after getting some very interesting data from his Slimeulation. Viktor learned that the slimes we normally find had a virus that has spreading through out the generations of slimes, and that prevented them from developing their entire behaviour and also prevented the species from evolving.
+The slime vaccine is an invention that Viktor made after getting some very interesting data from his Slimeulation. Viktor learned that the slimes we normally find had a virus that was spreading through out the generations of slimes, and that prevented them from developing their entire behaviour and also prevented the species from evolving.
 
 Through data acquired from the Slimeulation he developed a vaccine to cure slimes from this virus and released it into the Far, Far Range. Slimes will now have new behaviours and develop some that might or not be a consequence of the vaccine.
 
