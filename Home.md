@@ -10,4 +10,4 @@
 </p>
 <hr>
 <p align="center"><img width="60%" src="https://drive.google.com/uc?export=view&id=1_ae4Ii8Sf0wnFtY7o5RFqOyNMe6PKDT-"></p><br>
-<a href="#"><img width="25%" src="https://drive.google.com/uc?export=view&id=1NvVxd0b_AfRYolW9btLazt1CyWLIEq4r"></a>
+<a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/SlimeFindings"><img width="25%" src="https://drive.google.com/uc?export=view&id=1NvVxd0b_AfRYolW9btLazt1CyWLIEq4r"></a>
