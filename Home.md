@@ -9,5 +9,7 @@
 <b>This mod is an expansion pack for Slime Rancher, it adds a new storyline focused on the result of Viktor's Slimeulation. Bringing new content, features, gadgets, upgrades, and possibly even new areas to the game. This storyline is built with the idea that the player can still update the game and have a side storyline without any issues.<b>
 </p>
 <hr>
-<p align="center"><img width="60%" src="https://drive.google.com/uc?export=view&id=1_ae4Ii8Sf0wnFtY7o5RFqOyNMe6PKDT-"></p><br>
+<p align="center">
+<img width="60%" src="https://drive.google.com/uc?export=view&id=1_ae4Ii8Sf0wnFtY7o5RFqOyNMe6PKDT-"><br>
 <a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings"><img width="25%" src="https://drive.google.com/uc?export=view&id=1NvVxd0b_AfRYolW9btLazt1CyWLIEq4r"></a>
+</p>
