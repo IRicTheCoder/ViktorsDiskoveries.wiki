@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings"><img src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"></a>
+<a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings"><img src="https://drive.google.com/uc?export=view&id=1NvVxd0b_AfRYolW9btLazt1CyWLIEq4r"></a>
 </p>
 <hr>
 <p align="center"><img width="60%" src="https://drive.google.com/uc?export=view&id=1cNxeXwov-dm4eDnTiYhriISs4FbXPfc1"></p>
