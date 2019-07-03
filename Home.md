@@ -6,4 +6,4 @@
 
 ***
 
-<p align="center"><img width="15%" src="https://raw.githubusercontent.com/RicardoTheCoder/ViktorsDiskoveries/master/WikiPics/Versions/SlimeFindings/LogoFindings.png"></p>
+<p align="center"><img width="15%" src="https://drive.google.com/uc?export=view&id=1NvVxd0b_AfRYolW9btLazt1CyWLIEq4r"></p>
