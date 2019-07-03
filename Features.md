@@ -39,11 +39,3 @@
 | Oversized Slimes | Create new largos, gordos, hugos (from Huge, a 3 plort hybrid) and even roaming gordos |
 | Stylized Gordos | Gordos will now receive the Secret Style too (if the DLC is installed) |
 | NPC Based Pods | Viktor created special pods for all NPC's in the game, those pods require an upgrade (per pod type) to be opened and will contain special things to help progress in the lore/story of the mod |
-
-
-<p align="center">
-<img src="https://drive.google.com/uc?export=view&id=1XJ4Cs7M52WI_nMaUJeculcryus69zxvZ"><br>
-<a href="#"><img width="20%" src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"></a>
-<a href="#"><img width="25%" src="https://drive.google.com/uc?export=view&id=15pEzSQAXNYmBCIm-RB3-KLGJ3VFegCA0"></a>
-<a href="#"><img width="25%" src="https://drive.google.com/uc?export=view&id=1ZnqZ8jSNFaEIEKh1GlWaibHUyjW6FKcV"></a>
-</p>
