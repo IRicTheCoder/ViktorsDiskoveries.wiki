@@ -28,6 +28,6 @@ Lucky slimes seem to be back at their "I like the shiny stuff" behaviour. As the
 * Saber slimes have Elder Chicken and Elder Roostro as their favorites
 * Every slime has a super favorite, drops 3 plorts (For now all slimes super favor Gilded Ginger*)
 * Feeding kookadoba to any slime will make them drop 6 slime resources
-* Feeding spicy tofu to Pink or Crystal slime will drop Manifold Cube or Strange Diamonds respectively*
+* Feeding spicy tofu to Pink or Crystal slime will drop Manifolds Cube or Strange Diamonds respectively*
 * Lucky Slimes will eat shiny things (all shown in the list below):
   * Manifold Cubes will make a Lucky Slime turn into a Tarr Slime
