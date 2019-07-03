@@ -3,6 +3,6 @@
 * [Roadmap](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Roadmap)
 * [Changelog](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Changelog)
 
-**[Slime Fidings](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/SlimeFindings)**
-* [What is It?](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/SlimeFindings)
+**[Slime Fidings](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings)**
+* [What is It?](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings)
 * [Slime Vaccine](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Vaccine)
