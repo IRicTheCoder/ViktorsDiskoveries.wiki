@@ -1,9 +1,12 @@
-<p align="center"><img src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"></p>
+<p align="center">
+<img src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"><br>
+<a href="#"><img width="25%" src="https://drive.google.com/uc?export=view&id=1XJ4Cs7M52WI_nMaUJeculcryus69zxvZ"></a>
+<a href="#"><img width="25%" src="https://drive.google.com/uc?export=view&id=15pEzSQAXNYmBCIm-RB3-KLGJ3VFegCA0"></a>
+<a href="#"><img width="25%" src="https://drive.google.com/uc?export=view&id=1ZnqZ8jSNFaEIEKh1GlWaibHUyjW6FKcV"></a>
+</p>
 <hr>
 <p align="center">
 <b>This mod is an expansion pack for Slime Rancher, it adds a new storyline focused on the result of Viktor's Slimeulation. Bringing new content, features, gadgets, upgrades, and possibly even new areas to the game. This storyline is built with the idea that the player can still update the game and have a side storyline without any issues.<b>
 </p>
-
-***
-
+<hr>
 <img width="25%" src="https://drive.google.com/uc?export=view&id=1NvVxd0b_AfRYolW9btLazt1CyWLIEq4r">
