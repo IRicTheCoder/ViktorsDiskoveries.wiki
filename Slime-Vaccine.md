@@ -14,7 +14,7 @@ Through data acquired from the Slimeulation he developed a vaccine to cure slime
 # How does it affect slimes?
 After the vaccine was administrated, pink slime were the first to show new behaviours, it turns out that the virus was preventing them from reacting to a favorite food because they have more than one, as do the saber slimes (or their descendants). Pink slimes will now produce two plorts from eating Carrots, Pogofruits or Hen Hens and Saber Slimes will favor any elder chicken over any other type of meat.
 
-A strange behaviour has been observed, due to the vaccine being based of kookadobas to help deliver the antivirals, slimes have developed an appetite to them. Every slime resource found in the world, is generated from substances that fall from a slime's jelly skin, so when they eat kookadobas that process is overcharged and they drop a certain amount of slime resources.
+A strange behaviour has been observed, due to the vaccine being based of kookadobas to help deliver the antivirals, slimes have developed an appetite to them. Certain slime resource found in the world, is generated from substances that fall from a slime's jelly skin, so when they eat kookadobas that process is overcharged and they drop a certain amount of slime resources.
 
 One resource is special, the strange diamond, that resource exists mainly in a Crystal Slime's back. Viktor thinks that if you give him a food spicy enough and with their new found behaviour they might drop those diamonds.
 
