@@ -20,6 +20,8 @@ One resource is special, the strange diamond, that resource exists mainly in a C
 
 The miracle to ranchers came to be later on as Viktor kept studying the new behaviours, it seems that some slimes share a super favorite food, that super charges them and makes them produce 3 plorts.
 
+Lucky slimes seem to be back at their "I like the shiny stuff" behaviour. As they will go after certain things besides newbuck coins to put in their bellies. Viktor's Lucky Slime (as he found a way to make them docile), seems to be particularly attracted to his Manifold Cubes.
+
 # Summary (For those that don't want to read the lore)
 \* Will change in the future!
 * Pink slimes have Carrots, Pogofruits and Hen Hens as their favorites
