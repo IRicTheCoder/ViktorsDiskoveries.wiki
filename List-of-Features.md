@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="http://oi63.tinypic.com/nd22ig.jpg">
-</p>
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=1XJ4Cs7M52WI_nMaUJeculcryus69zxvZ"></p>
 
 # Implemented Features
 **PLEASE NOTE: This mod is lore/story based, which means that some of these features need to be unlocked in order for them to be present. Any feature on this list can still be removed, at any state of the development.**
