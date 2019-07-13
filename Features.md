@@ -4,40 +4,13 @@
 <hr>
 <p align="center"><img width="60%" src="https://drive.google.com/uc?export=view&id=1XJ4Cs7M52WI_nMaUJeculcryus69zxvZ"></p>
 
-# Implemented Features
 **PLEASE NOTE: This mod is lore/story based, which means that some of these features need to be unlocked in order for them to be present. Any feature on this list can still be removed, at any state of the development.**
 
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSgTb-qYk_1xUzWA_BIyflb4DK7kYoaijhBaY_nz8UVwAQ-c2tyQ32YGQ82vYHHyuN7V1ysame3I5R2/pubhtml?widget=true&amp;headers=false"></iframe>
+In the link below you can find the full list of features (Using Google Docs as it is easier to maintain). This is want you need to know about the file:
+* Implemented features have the chapter they got added in, the version and when they were last updated.
+* Features under development will be the main priority, so planned features will only move to that list when there is time or space to do so.
+* Fixing bugs is still the highest priority.
+* Planned features might not get implemented ever, but in case they are removed they will show up in the removed page.
+* Removed features have their own list with a reason for why they got removed.
 
-| Feature Name  | Description | Added in | Last Update |
-| ------------- | ------------- | ------------- | ------------- |
-| Adv. Collectors | Plort collectors can now collect Slime Resources | 0.1 | 0.1 |
-| Strange Diets | Slimes will drop slime resources if they eat kookadobas or spicy tofu | 0.1| 0.1 |
-| Super Favorites | All slimes have super favorites, those are foods that ensure they drop 3 plorts (Gilded Ginger for now) | 0.1 | 0.1 |
-| Extra Vacs | Saber slimes can now be vacuumed, other things to be added | 0.1 | 0.1 |
-| Extra Favs | Saber slimes and Pink slimes now have favorite foods | 0.1 | 0.1 |
-
-# Features Under Development
-**PLEASE NOTE: The features being developed are the main attention, while bugs will be address as fast as possible, planned features will only come into this list when space and time is available for such**
-
-| Feature Name  | Description | State |
-| ------------- | ------------- | ------------- |
-| Config System | Allows the mod to be configured and features disabled | 40% Done | 
-| Global Save System | Somethings that you unlock during gameplay, can stay even if you create a new save | 10% Done |
-| New Farmables | Make kookadobas and Gilded Ginger farmable with a special upgrade | 5% Done |
-
-# Planned Features
-**PLEASE NOTE: Planned features might be scrapped and may not be actually done**
-
-| Feature Name  | Description |
-| ------------- | ------------- |
-| Ranchable Tarrs | Tarrs will produce plorts that will have special properties |
-| Extra Gadget Zones | New gadget zones added to the ranch expansions |
-| The Slimetlantis | A new area accessible via Viktor's Workshop that has slimes that live underwater. This brings some new features, upgrades and gadgets |
-| Splitable Largos | Feed a Tarr Plort to a largo, it will split into it's source slimes |
-| "Meteor Slime" | A reinvention of the meteor slime |
-| Cubinator | Turns a slime into a cube version, courtesy of Viktor Humphries (This will actually be useful) _Separated from the New Gadgets as this is more than a normal gadget_ |
-| New Gadgets | New gadgets that bring new mechanics into the game, including reviving some old game ideas like the Hydro Shower |
-| Oversized Slimes | Create new largos, gordos, hugos (from Huge, a 3 plort hybrid) and even roaming gordos |
-| Stylized Gordos | Gordos will now receive the Secret Style too (if the DLC is installed) |
-| NPC Based Pods | Viktor created special pods for all NPC's in the game, those pods require an upgrade (per pod type) to be opened and will contain special things to help progress in the lore/story of the mod |
+[Full List of Features](https://docs.google.com/spreadsheets/d/1dZq5rXa3fv_Bq8B0TBAvJUrvxcgQGK41k9V-c2sre9s/edit?usp=sharing)
