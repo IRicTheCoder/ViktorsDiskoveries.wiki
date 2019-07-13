@@ -7,6 +7,8 @@
 # Implemented Features
 **PLEASE NOTE: This mod is lore/story based, which means that some of these features need to be unlocked in order for them to be present. Any feature on this list can still be removed, at any state of the development.**
 
+<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSgTb-qYk_1xUzWA_BIyflb4DK7kYoaijhBaY_nz8UVwAQ-c2tyQ32YGQ82vYHHyuN7V1ysame3I5R2/pubhtml?widget=true&amp;headers=false"></iframe>
+
 | Feature Name  | Description | Added in | Last Update |
 | ------------- | ------------- | ------------- | ------------- |
 | Adv. Collectors | Plort collectors can now collect Slime Resources | 0.1 | 0.1 |
