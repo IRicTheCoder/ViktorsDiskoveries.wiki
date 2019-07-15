@@ -25,7 +25,7 @@ Lucky slimes seem to be back at their "I like the shiny stuff" behaviour. As the
 # Summary (For those that don't want to read the lore)
 \* Will change in the future!
 * Pink slimes have Carrots, Pogofruits and Hen Hens as their favorites
-* Saber slimes have Elder Chicken and Elder Roostro as their favorites
+* Saber slimes have Elder Hens and Elder Roostro as their favorites
 * Every slime has a super favorite, drops 3 plorts (For now all slimes super favor Gilded Ginger*)
 * Feeding kookadoba to any slime will make them drop 6 slime resources
 * Feeding spicy tofu to Pink or Crystal slime will drop Manifolds Cube or Strange Diamonds respectively*
