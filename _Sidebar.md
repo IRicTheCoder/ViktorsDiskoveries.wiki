@@ -6,3 +6,5 @@
 **[Slime Fidings](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings)**
 * [What is It?](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings)
 * [Slime Vaccine](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Vaccine)
+* [Oh My Tarr](#)
+* [Slimeplex](#)
