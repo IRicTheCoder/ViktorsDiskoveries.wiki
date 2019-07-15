@@ -4,6 +4,6 @@
 </p>
 <hr>
 <p align="center">
-<b>UNDERCONSTRUCTION<b>
+<b>The Slime Findings is the first Chapter of the mod. In this chapter Viktor will discover a lot of new things about the slimes. The amount of findings will lower in the next chapters, as they will become more focuses. This is the intro chapter and so it contains more lore than things to do.<b>
 </p>
 <hr>
