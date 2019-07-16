@@ -22,3 +22,5 @@
 * Slimeplex
 
 **II: Mochi's Secret**
+* New Tech in the Ranch
+* Gold or Nothing
