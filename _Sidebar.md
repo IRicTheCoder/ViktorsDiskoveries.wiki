@@ -1,3 +1,5 @@
+<center><h2>General</h2></center>
+
 **[Mod Pages](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki)**
 * [Features](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Features)
 * [Roadmap](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Roadmap)
@@ -10,6 +12,8 @@
 * [World](#)
 * [Slime Science](#)
 * [New Tabs](#)
+
+<center><h2>Chapters</h2></center>
 
 **[Slime Fidings](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings)**
 * [What is It?](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings)
