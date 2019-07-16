@@ -5,18 +5,20 @@
 * [Roadmap](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Roadmap)
 * [Changelog](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Changelog)
 
-**[Slimepedia](#)**
-* [Slimes](#)
-* [Resources](#)
-* [Ranch](#)
-* [World](#)
-* [Slime Science](#)
-* [New Tabs](#)
+**Slimepedia**
+* Slimes
+* Resources
+* Ranch
+* World
+* Slime Science
+* New Tabs
 
 <center><h2>Chapters</h2></center>
 
-**One:** **[Slime Fidings](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings)**
+**I: [Slime Fidings](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings)**
 * [What is It?](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings)
 * [Slime Vaccine](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Vaccine)
-* [Oh My Tarr](#)
-* [Slimeplex](#)
+* Oh My Tarr
+* Slimeplex
+
+**II: Mochi's Secret**
