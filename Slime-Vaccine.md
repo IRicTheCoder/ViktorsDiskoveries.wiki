@@ -4,8 +4,6 @@
 <hr>
 <p align="center"><img width="60%" src="https://drive.google.com/uc?export=view&id=1cNxeXwov-dm4eDnTiYhriISs4FbXPfc1"></p>
 
-<p align="center"><i>There is a summary at the end for those of you that don't want to read the lore</i></p>
-
 # What is the Slime Vaccine?
 The slime vaccine is an invention that Viktor made after getting some very interesting data from his Slimeulation. Viktor learned that the slimes we normally find had a virus that was spreading through out the generations of slimes, and that prevented them from developing their entire behaviour and also prevented the species from evolving.
 
@@ -21,13 +19,3 @@ One resource is special, the strange diamond, that resource exists mainly in a C
 The miracle to ranchers came to be later on as Viktor kept studying the new behaviours, it seems that some slimes share a super favorite food, that super charges them and makes them produce 3 plorts.
 
 Lucky slimes seem to be back at their "I like the shiny stuff" behaviour. As they will go after certain things besides newbuck coins to put in their bellies. Viktor's Lucky Slime (as he found a way to make them tameable), seems to be particularly attracted to his Manifold Cubes.
-
-# Summary (For those that don't want to read the lore)
-\* Will change in the future!
-* Pink slimes have Carrots, Pogofruits and Hen Hens as their favorites
-* Saber slimes have Elder Hens and Elder Roostro as their favorites
-* Every slime has a super favorite, drops 3 plorts (For now all slimes super favor Gilded Ginger*)
-* Feeding kookadoba to any slime will make them drop 6* slime resources
-* Feeding spicy tofu to Pink or Crystal slime will drop Manifolds Cube or Strange Diamonds respectively*
-* Lucky Slimes will eat shiny things (all shown in the list below):
-  * Manifold Cubes will make a Lucky Slime turn into a Tarr Slime
