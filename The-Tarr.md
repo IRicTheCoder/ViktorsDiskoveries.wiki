@@ -3,5 +3,5 @@
 </p>
 <hr>
 <p align="center">
-<img src="https://drive.google.com/uc?export=view&id=1aeKwlMJzbulqrrfbyWYYmGLw4q1AjSti">
+<img width="50%" src="https://drive.google.com/uc?export=view&id=1aeKwlMJzbulqrrfbyWYYmGLw4q1AjSti">
 </p>
