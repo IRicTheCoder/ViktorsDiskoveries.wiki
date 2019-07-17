@@ -6,7 +6,7 @@
 
 **PLEASE NOTE: This mod is lore/story based, which means that some of these features need to be unlocked in order for them to be present. Any feature on this list can still be removed, at any state of the development.**
 
-In the link below you can find the full list of features (Using Google Docs as it is easier to maintain). This is want you need to know about the file:
+In the link below you can find the full list of features (Using Google Docs as it is easier to maintain). This is what you need to know about the file:
 * Implemented features have the chapter they got added in, the version and when they were last updated.
 * Features under development will be the main priority, so planned features will only move to that list when there is time or space to do so.
 * Fixing bugs is still the highest priority.
