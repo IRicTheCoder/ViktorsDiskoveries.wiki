@@ -1,4 +1,0 @@
-<p align="center">
-<a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slimes"><img src="https://drive.google.com/uc?export=view&id=1-PHDIzluGOlouknBsnW1F2rohXgqUbly"></a>
-</p>
-<hr>
