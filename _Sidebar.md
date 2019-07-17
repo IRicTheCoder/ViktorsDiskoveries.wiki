@@ -6,7 +6,7 @@
 * [Changelog](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Changelog)
 
 **Slimepedia**
-* Slimes
+* [Slimes](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slimes)
 * Resources
 * Ranch
 * World
