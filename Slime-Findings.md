@@ -8,6 +8,6 @@
 <hr>
 <p align="center">
 <a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Vaccine"><img width="30%" 
-src="https://drive.google.com/uc?export=view&id=1cNxeXwov-dm4eDnTiYhriISs4FbXPfc1"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+src="https://drive.google.com/uc?export=view&id=1cNxeXwov-dm4eDnTiYhriISs4FbXPfc1"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Oh-My-Tarr"><img width="30%" src="https://drive.google.com/uc?export=view&id=1zTEy4zfELbj_HRAIpOMFWBP5YD_4-o0h"></a>
 </p>
