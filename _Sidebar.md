@@ -24,3 +24,6 @@
 **II: Mochi's Secret**
 * New Tech in the Ranch
 * Gold or Nothing
+
+**III: The Sora Continent**
+* A whole new Ranch
