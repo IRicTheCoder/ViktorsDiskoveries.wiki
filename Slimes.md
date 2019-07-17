@@ -4,7 +4,7 @@
 <hr>
 <p align="center"><img width="50%" src="https://drive.google.com/uc?export=view&id=1-PHDIzluGOlouknBsnW1F2rohXgqUbly"></p>
 
-## Chapters
+# Chapters
 * [Slime Findings](#slime-findings)
 
 # Slime Findings
