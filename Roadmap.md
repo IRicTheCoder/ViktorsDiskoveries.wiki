@@ -2,7 +2,12 @@
 <a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki"><img src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"></a>
 </p>
 <hr>
-<p align="center"><img width="60%" src="https://drive.google.com/uc?export=view&id=15pEzSQAXNYmBCIm-RB3-KLGJ3VFegCA0"></p>
+<p align="center"><img width="60%" src="https://drive.google.com/uc?export=view&id=15pEzSQAXNYmBCIm-RB3-KLGJ3VFegCA0"><br>
+<i>As chapters are released they will go into a smaller list with a link to a file that contains the roadmap that has previously here</i></p>
+
+# Navigation
+* [Slime Findings](#chapter-i---slime-findings)
+* [Released Chapters](#released-chapters)
 
 # Chapter I - Slime Findings
 _This chapter starts after you finish all the missions for Viktor in Viktor's Workshop_
@@ -31,3 +36,6 @@ Even though this is true, some slimes are actually completely new, them being th
 Find out more [here](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/slimes)
 
 **MORE TO BE ADDED SOON**
+
+# Released Chapters
+No chapter has been released yet.
