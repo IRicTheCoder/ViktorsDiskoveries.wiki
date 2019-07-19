@@ -19,10 +19,15 @@
 * [Slime Vaccine](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Vaccine)
 * [Oh My Tarr](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Oh-My-Tarr)
 * Slimeplex
+* Synergistic Largos
+* Oops! I Glitched Reality
 
 **II: Mochi's Secret**
 * New Tech in the Ranch
 * Gold or Nothing
+* A Source of Dreams
+* Slimepedia Upgrade
 
 **III: The Sora Continent**
 * A whole new Ranch
+* A fantastic slimy view
