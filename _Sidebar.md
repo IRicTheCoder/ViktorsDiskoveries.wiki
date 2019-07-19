@@ -24,6 +24,7 @@
 
 **II: Mochi's Secret**
 * New Tech in the Ranch
+* The truth about Quicksilvers
 * Gold or Nothing
 * A Source of Dreams
 * Slimepedia Upgrade
