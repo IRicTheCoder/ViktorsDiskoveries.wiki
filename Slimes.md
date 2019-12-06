@@ -24,6 +24,7 @@
 </p>
 
 # Mochi's Secret
+**INFO ONDER CONSTRUCTION**
 <p align="center">
 <img width="45%" src="https://drive.google.com/uc?export=view&id=1aGtzGdkH5gFq3cJxNUXIvMHz9-Kb-MY2">
 <img width="45%" src="https://drive.google.com/uc?export=view&id=1bLflkNu6JHbkkLNoVERiT20LXKI2rEm1">
