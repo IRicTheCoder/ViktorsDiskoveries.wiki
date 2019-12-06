@@ -18,9 +18,9 @@
 **I: [Slime Fidings](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings)**
 * [Slime Vaccine](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Vaccine)
 * [Oh My Tarr!](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Oh-My-Tarr)
-* [Slimeplex](#)
-* [Synergistic Largos](#)
-* [Oops! I Glitched Reality](#)
+* [Slimeplex](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slimeplex)
+* [Synergistic Largos](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Synergistic-Largos)
+* [Oops! I Glitched Reality](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Oops-I-Glitched-Reality)
 
 **II: Mochi's Secret**
 * New Tech in the Ranch
