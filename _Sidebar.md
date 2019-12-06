@@ -20,7 +20,7 @@
 * [Oh My Tarr!](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Oh-My-Tarr)
 * [Slimeplex](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slimeplex)
 * [Synergistic Largos](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Synergistic-Largos)
-* [Oops! I Glitched Reality](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Oops-I-Glitched-Reality)
+* [Oops! I Glitched Reality](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Oops!-I-Glitched-Reality)
 
 **II: Mochi's Secret**
 * New Tech in the Ranch
