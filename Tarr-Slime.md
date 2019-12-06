@@ -7,9 +7,7 @@
 <!-- INFO -->
 <p align="center"><img src="https://drive.google.com/uc?export=view&id=1P0yLPeBMdglwCTNbSlbEyyMfLBOHlc77"></p>
 <p><img src="https://drive.google.com/uc?export=view&id=1HG5aS_Clq21M1_GjQmXhv_5FqW3tlak7"></p>
-
 <p><img src="https://drive.google.com/uc?export=view&id=16hJIkmQe0YNPPJwyprpMNLGCUwvqAqbC"></p>
-
 <p><img src="https://drive.google.com/uc?export=view&id=1d4-uF1-uUz7uxu6bv2YvW5QSTRm1nWub"></p>
 
 <!-- LORE -->
