@@ -2,8 +2,7 @@
 <img src="https://drive.google.com/uc?export=view&id=14BHrESyraBIEUrlmX74PWPPCRQbYL5ic">
 </p>
 <hr>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://drive.google.com/uc?export=view&id=1UbucCjzilxoum2sYBM7txAdt0RC24qRk"></p>
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=1UbucCjzilxoum2sYBM7txAdt0RC24qRk"></p>
 
 <!-- INFO -->
 <p align="center"><img src="https://drive.google.com/uc?export=view&id=1P0yLPeBMdglwCTNbSlbEyyMfLBOHlc77"></p>
