@@ -6,6 +6,7 @@
 
 # Chapters
 * [Slime Findings](#slime-findings)
+* [Mochi's Secret](#mochis-secret)
 
 # Slime Findings
 <p align="center">
@@ -20,4 +21,11 @@
 <br>
 <img width="45%" src="https://drive.google.com/uc?export=view&id=1yGOeQjAA6KSCmVChT1jBbP4e3lGBMz1Q">
 <img width="45%" src="https://drive.google.com/uc?export=view&id=1egW2FZDhEh3PB9UojeE8Jp7Z1tyts5iz">
+</p>
+
+# Mochi's Secret
+<p align="center">
+<img width="45%" src="https://drive.google.com/uc?export=view&id=1aeKwlMJzbulqrrfbyWYYmGLw4q1AjSti">
+<img width="45%" src="https://drive.google.com/uc?export=view&id=1FVjf8cN_grgoY2kAEOtOC4cpAkwuFHaA">
+<br>
 </p>
