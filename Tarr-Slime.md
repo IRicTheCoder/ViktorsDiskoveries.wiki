@@ -2,18 +2,18 @@
 <img src="https://drive.google.com/uc?export=view&id=14BHrESyraBIEUrlmX74PWPPCRQbYL5ic">
 </p>
 <hr>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://drive.google.com/uc?export=view&id=1UbucCjzilxoum2sYBM7txAdt0RC24qRk"></p>
 
 <!-- INFO -->
 <p align="center"><img src="https://drive.google.com/uc?export=view&id=1P0yLPeBMdglwCTNbSlbEyyMfLBOHlc77"></p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p>&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://drive.google.com/uc?export=view&id=1HG5aS_Clq21M1_GjQmXhv_5FqW3tlak7"></p>
 
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p>&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://drive.google.com/uc?export=view&id=16hJIkmQe0YNPPJwyprpMNLGCUwvqAqbC"></p>
 
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p>&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://drive.google.com/uc?export=view&id=1d4-uF1-uUz7uxu6bv2YvW5QSTRm1nWub"></p>
 
 <!-- LORE -->
