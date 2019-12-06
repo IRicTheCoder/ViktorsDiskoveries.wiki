@@ -32,3 +32,8 @@
 **III: The Sora Continent**
 * A whole new Ranch
 * A fantastic slimy view
+
+**IV: The new Ranchers**
+**V: Thora's Way**
+**VI: Slime Face Moon**
+**VII: Hobson's Mision**
