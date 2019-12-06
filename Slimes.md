@@ -25,7 +25,9 @@
 
 # Mochi's Secret
 <p align="center">
-<img width="45%" src="https://drive.google.com/uc?export=view&id=1aeKwlMJzbulqrrfbyWYYmGLw4q1AjSti">
-<img width="45%" src="https://drive.google.com/uc?export=view&id=1FVjf8cN_grgoY2kAEOtOC4cpAkwuFHaA">
+<img width="45%" src="https://drive.google.com/uc?export=view&id=1aGtzGdkH5gFq3cJxNUXIvMHz9-Kb-MY2">
+<img width="45%" src="https://drive.google.com/uc?export=view&id=1bLflkNu6JHbkkLNoVERiT20LXKI2rEm1">
 <br>
+<img width="45%" src="https://drive.google.com/uc?export=view&id=1dECyua0MIK989paEhGSx78ohQULEca6k">
+<img width="45%" src="https://drive.google.com/uc?export=view&id=1lPQGiUlz2lSuWYNVxWyPJYhV1hzd4JN4">
 </p>
