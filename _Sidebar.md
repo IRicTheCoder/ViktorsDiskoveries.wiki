@@ -1,4 +1,4 @@
-<center><h2>General</h2></center>
+<!--<center><h2>General</h2></center>
 
 **[Mod Pages](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki)**
 * [Features](https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Features)
@@ -40,3 +40,4 @@
 **VI: Slime Face Moon**
 
 **VII: Hobson's Mision**
+-->
