@@ -13,6 +13,6 @@
 <img width="60%" src="https://drive.google.com/uc?export=view&id=1_ae4Ii8Sf0wnFtY7o5RFqOyNMe6PKDT-"><br><br>
 <a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings"><img width="25%" src="https://drive.google.com/uc?export=view&id=1NvVxd0b_AfRYolW9btLazt1CyWLIEq4r"></a>
 </p>-->
-<center><h1>Click the image to go to the website</h1>
+<p align="center"><h2>Click the image to go to the website</h2>
 <a href="http://vikdisk.ricthecoder.com/"><img src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"></a>
-</center>
+</p>
