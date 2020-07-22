@@ -14,5 +14,5 @@
 <a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings"><img width="25%" src="https://drive.google.com/uc?export=view&id=1NvVxd0b_AfRYolW9btLazt1CyWLIEq4r"></a>
 </p>-->
 <p align="center"><b>Click the image to go to the website</b><br>
-<a href="http://vikdisk.ricthecoder.com/"><img src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"></a>
+<a href="http://vikdisk.ricthecoder.com/" target="_blank"><img src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"></a>
 </p>
