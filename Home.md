@@ -1,4 +1,4 @@
-<p align="center">
+<!--<p align="center">
 <img src="https://drive.google.com/uc?export=view&id=1wdsevGD3CST7KrLiCEATuUk3mead8W3I"><br><br>
 <a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Features"><img width="30%" src="https://drive.google.com/uc?export=view&id=1XJ4Cs7M52WI_nMaUJeculcryus69zxvZ"></a>
 <a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Roadmap"><img width="30%" src="https://drive.google.com/uc?export=view&id=15pEzSQAXNYmBCIm-RB3-KLGJ3VFegCA0"></a>
@@ -12,4 +12,4 @@
 <p align="center">
 <img width="60%" src="https://drive.google.com/uc?export=view&id=1_ae4Ii8Sf0wnFtY7o5RFqOyNMe6PKDT-"><br><br>
 <a href="https://github.com/RicardoTheCoder/ViktorsDiskoveries/wiki/Slime-Findings"><img width="25%" src="https://drive.google.com/uc?export=view&id=1NvVxd0b_AfRYolW9btLazt1CyWLIEq4r"></a>
-</p>
+</p>-->
